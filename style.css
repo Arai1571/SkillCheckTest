@@ -1,0 +1,44 @@
+html, body {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+}
+
+/* 赤い枠：画面いっぱい */
+.outer {
+    width: 100vw;
+    height: 100vh;
+    background: red;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* 黄色い枠（親） */
+.inner {
+    width: 80%;
+    height: 80%;
+    background: yellow;
+    position: relative; /* ← これが超重要 */
+}
+
+/* 黒いブロック（初期位置：右上） */
+#block {
+    width: 100px;
+    height: 50px;
+    background: black;
+    position: absolute;
+
+    top: 10px;
+    right: 10px;
+
+    transition: 1s ease;
+}
+
+/* 移動先：左下 */
+#block.move {
+    top: auto;
+    right: auto;
+    bottom: 10px;
+    left: 10px;
+}
