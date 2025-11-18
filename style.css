@@ -1,10 +1,11 @@
+/* デフォルトの余白をなくす */
 html, body {
     margin: 0;
     padding: 0;
     height: 100%;
 }
 
-/* 赤い枠：ウィンドウサイズ */
+/* 赤枠：ウィンドウサイズに合わせる */
 .outer {
     width: 100vw;
     height: 100vh;
@@ -14,31 +15,21 @@ html, body {
     align-items: center;
 }
 
-/* 黄色い枠 */
+/* 内側の黄色枠：親要素の80％サイズで中央配置 */
 .inner {
-    width: 80%;
-    height: 80%;
+    width: 80vw;
+    height: 80vh;
     background: yellow;
     position: relative;
 }
 
-/* 黒いブロック（初期位置：右上） */
+/* 黒ブロック */
 #block {
-    width: 100px;
-    height: 50px;
+    width: 80px;
+    height: 40px;
     background: black;
     position: absolute;
-
     top: 10px;
     right: 10px;
-
-    transition: 1s ease;
-}
-
-/* 移動先：左下 */
-#block.move {
-    top: auto;
-    right: auto;
-    bottom: 10px;
-    left: 10px;
+    transition: transform 1s linear;
 }
