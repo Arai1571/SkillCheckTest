@@ -4,7 +4,7 @@ html, body {
     height: 100%;
 }
 
-/* 赤い枠：画面いっぱい */
+/* 赤い枠：ウィンドウサイズ */
 .outer {
     width: 100vw;
     height: 100vh;
@@ -14,12 +14,12 @@ html, body {
     align-items: center;
 }
 
-/* 黄色い枠（親） */
+/* 黄色い枠 */
 .inner {
     width: 80%;
     height: 80%;
     background: yellow;
-    position: relative; /* ← これが超重要 */
+    position: relative;
 }
 
 /* 黒いブロック（初期位置：右上） */
